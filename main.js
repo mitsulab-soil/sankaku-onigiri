@@ -1,21 +1,56 @@
-const songs=[["かえりみち","1:59","G　108 BPM","0:09","フォーク × シャッフル・ブルース","G6 → D/F♯ → D6/F♯ → Em7 → Cmaj9 → Cm6 → G/D → G6","靴ひもを結ぶ手と、少しずつ揃う二人の足音。ギターが歌の切れ目に返事をし、ベースが次の小節に半音下から踏み込みます。","0:47　最初のサビでは、Cmaj9 のミが Cm6 でミ♭に下がります。最後のサビは同じ場所を D7 に変え、足取りを前へ。"],["さんかくの夜","2:08","D　96 BPM","0:10","ミニマルポップ × ネオソウル","Bm7 → Gmaj7/B → Dadd9/A → D/F♯ → Gmaj9 → Em9 → Dadd9/A → Dmaj9","握ったおにぎりの角が丸くなるまでの短い時間。近くの声と床に響く低音の間に、細いギターの音が入ります。","0:40　サビの頭で低音のシを二小節保ち、上の音だけが動きます。終盤は Gmaj7/D から Gm6/D へ。レを残したまま、シが半音沈みます。"],["湯気のむこう","2:16","C　76 BPM","0:13","室内楽 × 日本語フォーク","Dm9 → G7sus4 → Cmaj9/E → Am7 → Fmaj9 → G6 → C6 → Cadd9","朝の食卓。ピアノが和音を一音ずつほどき、チェロが長い息でつなぎます。リズムは縁を叩く小さな音で支えました。","0:38　サビの着地点で C の下にミを置きます。1:03の間奏では Fm6 のラ♭が C/E のソへ下がり、景色が一瞬曇ります。"],["雨のすきま","2:20","Em　92 BPM","0:11","ドリアン・ファンク × 電子音響","Em7 → Dadd9/F♯ → G6 → A13 → Cmaj9 → D7sus4 → Am9 → B7","バス停の屋根に落ちる雨と、少し遅れて鳴る靴音。サビのベースはミ、ファ♯、ソ、ラと上り、A13 のド♯が次の Cmaj9 でドに戻ります。","1:03　打楽器が引き、合成した雨粒と短い鍵盤の音が拍を引き継ぎます。最後は B7 の代わりに Em9 に着地します。"],["雨戸のあと","2:26","D　6/8 → 4/4","0:24・1:22","アンビエント・ブルース × フィンガースタイル","D9 → G9 → D9 → D9 ／ G9 → G9 → Dm9 → D9 ／ B♭maj9 → A9sus4 → Dsus2 → A7(♭9)","雨戸を引いたあとも、耳の奥には雨が残る。12小節ブルースの形に、レ、ファ、ソ、ラ♭、ラと上がる旋律を置きました。","0:24　6拍子の揺れから「さんかくの夜」の一節へ。1:06ごろに弦が途切れると、それまで後ろにあった雨が拍の中心に出ます。"],["木目の拍","2:34","E　5/4 → 4/4","0:29・1:50","実験フォーク × 変拍子ブルース","E5(add9) → A9/E → E5(add9) → E5(add9) ／ A9/E → A9/E → E5(add9) → B7(♯9)","木の机を指で叩く、少し不揃いな五つの拍。最低音のミに対して、長調とも短調とも決めないギターと、音程の曲がる旋律が重なります。","1:22　最初の「3＋2」が「2＋3」に入れ替わります。拍数は同じでも、体の揺れる位置が変わります。歌は「雨のすきま」から。"],["さじの月","2:11","Am　3/4 → 4/4","0:25・1:27","ジャズワルツ × ミニマル音楽","Am9 → D13 → Am9 → D13 ／ Fmaj9 → E7(♭9) → Am9 → A6/9","食卓のさじに小さな月が映る。三拍子で回るナイロン弦の上に、金属を軽く弾いたような短い音を散らしました。","0:25　「湯気のむこう」の歌に合わせて四拍子へ。曲末では Am9 のドをド♯に上げ、同じラの上で明るさを変えます。"],["各駅停車の窓","2:24","Bm　7/8 → 4/4","0:33・1:47","変拍子ポップ × エレクトロニカ","Bm9 → Bm9 → Gmaj7 → D/A ／ Em9 → A13 → Dmaj9 → F♯7","窓の外の明かりを、低い打音の「2＋2＋3」と、隙間に入るエレキで描きました。Dmaj9 で一度開けた景色が F♯7 で再びロ短調へ向かいます。","0:33　走行音のような七拍が止まり、「さんかくの夜」の二番が四拍子で入ります。窓に映った家の食卓を思い出す場面です。"],["眠る家","2:20","C　4/4　62 → 76 BPM","0:31・1:30","ドローン × 室内楽フォーク","Cadd9 → Dm7/C → Fmaj7/C → Cadd9 ／ A♭maj7 → E♭/G → Fm6 → Gsus4","家が寝静まったあとも鳴っている低い音。ドを伸ばしながら上の和音を動かし、ピアノやハープの残響を次の小節に残します。","0:31　「湯気のむこう」の冬の一節で脈が少し速くなります。歌が終わると、借用和音の A♭maj7 が部屋の色を変えます。"],["朝をひらく","2:21","G　4/4　98 → 108 BPM","0:40・1:37","ゴスペル・ブルース × アコースティックポップ","G7 → C9 → G7 → D7 ／ Cmaj9 → Cm6 → G/D → Em7 → Am7 → D7sus4 → G6/9 → G6/9","カーテンを開ける朝。1曲目の冒頭と同じ四つのコードを、オルガンと歩くベースで迎えます。ギターの短い返事はソ、シ♭、シ、レ、シ。","1:37　「かえりみち」の「きみの歩幅でいいよ」が帰ってきます。最後は G6/9 にラとミを残し、また最初の曲へつながります。"]]
-const axes=[
-['身体性 × 空間性','Ambient Blues','息の切れ目で環境音が前に出る。足で刻んでいた拍を、いつの間にか雨粒が引き継ぎます。',4],
-['記憶 × 実験','Experimental Folk','食卓に残る歌の記憶を、金属の音とワルツの往復でたどります。',7],
-['身体性 × 記憶','Acoustic Blues','声とギターが交互に歌い、二人の歩幅が少しずつ揃います。',1],
-['身体性 × 実験','Experimental Soul','五つの拍を、三つと二つ、二つと三つに組み替えます。揺れ方の違いを手で確かめて。',6],
-['記憶 × 空間性','Ambient Folk','寝静まった家の低音に、別の曲で一度聴いた歌が重なります。',9],
-['実験 × 空間性','Generative Ambient','長さの異なる環境音と反復が、少しずつ重なり方を変える。雨の間奏は、この発想の入り口です。',5]]
-const list=document.querySelector('#list'),buttons=document.querySelector('.axes'),focusBox=document.querySelector('.focus')
-songs.forEach(([name,len,key,time,genre,code,a,b],i)=>{
- if(!(i%2))list.insertAdjacentHTML('beforeend','<section><img loading="lazy" width="2172" height="724" src="media/dip'+i/2+'.webp" alt="'+name+' と '+songs[i+1][0]+' の情景"></section>')
- list.lastElementChild.insertAdjacentHTML('beforeend','<article id="song'+(i+1)+'"><details><summary class="row"><span class="num">'+String(i+1).padStart(2,'0')+'</span><div class="song">'+name+'</div><small>'+genre+'</small><time>'+len+'</time></summary><div class="notes"><strong>'+genre+'</strong><p>'+a+'</p><b>'+key+'<br>'+code+'</b><p>'+b+'</p></div></details></article>')
-})
-function select(i){
- const [label,en,copy,n]=axes[i]
- Array.from(buttons.children).forEach((b,j)=>b.setAttribute('aria-pressed',i===j))
- focusBox.innerHTML='<h3>'+en+'</h3><p>'+copy+'</p><a href="#song'+n+'">作品を読む　'+songs[n-1][0]+' ↘</a>'
- focusBox.querySelector('a').onclick=()=>document.querySelector('#song'+n+' details').open=true
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)]
+const names=['かえりみち','さんかくの夜','湯気のむこう','雨のすきま']
+/* 試聴 */
+const audio=$('audio'),bar=$('.bar'),pos=$('.pos');let cur=0
+const fmt=s=>Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0')
+function paint(){
+ const on=!audio.paused
+ $$('.play,.cta').forEach(b=>{const me=+b.dataset.song===cur&&on;b.classList.toggle('on',me);b.setAttribute('aria-label',names[b.dataset.song-1]+(me?'を一時停止':'（歌なし）を再生'))})
+ $('.toggle').classList.toggle('on',on);$('.toggle').setAttribute('aria-label',on?'一時停止':'再生')
 }
-axes.forEach(([label],i)=>{const b=document.createElement('button');b.textContent=label;b.onclick=()=>select(i);buttons.append(b)})
-select(0)
+function start(n,t){
+ if(cur!==n){cur=n;audio.src='audio/0'+n+'.m4a';$('.now').textContent=names[n-1]+'（歌なし）';pos.value=0;$('.t').textContent='0:00'}
+ bar.hidden=false;document.body.classList.add('playing')
+ if(t!=null){if(audio.readyState)audio.currentTime=t;else audio.addEventListener('loadedmetadata',()=>audio.currentTime=t,{once:true})}
+ audio.play().catch(e=>{if(e.name!=='AbortError')$('.now').textContent=names[n-1]+'　再生できませんでした'})
+}
+$$('.play,.cta').forEach(b=>b.onclick=()=>{const n=+b.dataset.song;cur===n&&!audio.paused?audio.pause():start(n)})
+$$('.seek').forEach(b=>b.onclick=()=>start(+b.dataset.song,+b.dataset.t))
+$('.toggle').onclick=()=>audio.paused?start(cur):audio.pause()
+$('.close').onclick=()=>{audio.pause();bar.hidden=true;document.body.classList.remove('playing')}
+pos.oninput=()=>{if(audio.duration)audio.currentTime=pos.value/100*audio.duration}
+audio.ontimeupdate=()=>{if(audio.duration)pos.value=audio.currentTime/audio.duration*100;$('.t').textContent=fmt(audio.currentTime)}
+audio.onplay=audio.onpause=audio.onended=paint
+/* メニュー */
+const tg=$('#toggle'),nav=$('#nav'),open=s=>{tg.setAttribute('aria-expanded',s);tg.textContent=s?'閉じる':'メニュー';nav.classList.toggle('open',s)}
+tg.onclick=()=>open(!nav.classList.contains('open'))
+nav.onclick=e=>{if(e.target.closest('a'))open(false)}
+document.addEventListener('click',e=>{if(!e.target.closest('.atama'))open(false)})
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('open')){open(false);tg.focus()}})
+/* 二つの軸 */
+const axes=[
+['身体性 × 空間性','Ambient Blues','息の切れ目で環境音が前に出る。足で刻んでいた拍を、いつの間にか雨粒が引き継ぎます。',4,'雨のすきま'],
+['記憶 × 実験','Experimental Folk','食卓に残る歌の記憶を、金属の音とワルツの往復でたどります。',7,'さじの月'],
+['身体性 × 記憶','Acoustic Blues','声とギターが交互に歌い、二人の歩幅が少しずつ揃います。',1,'かえりみち'],
+['身体性 × 実験','Experimental Soul','五つの拍を、三つと二つ、二つと三つに組み替えます。揺れ方の違いを手で確かめて。',6,'木目の拍'],
+['記憶 × 空間性','Ambient Folk','寝静まった家の低音に、別の曲で一度聴いた歌が重なります。',9,'眠る家'],
+['実験 × 空間性','Generative Ambient','長さの異なる環境音と反復が、少しずつ重なり方を変える。雨の間奏は、この発想の入り口です。',5,'雨戸のあと']]
+const box=$('.axes'),fo=$('.focus')
+if(box){
+ const select=i=>{const[,en,copy,n,name]=axes[i];$$('button',box).forEach((b,j)=>b.setAttribute('aria-pressed',i===j))
+  $$('.jiku li').forEach(l=>l.classList.toggle('iru',axes[i][0].includes($('b',l).textContent)))
+  fo.innerHTML=`<a href="kyoku.html#song${n}"><img src="media/s${n}-s.webp" width="480" height="600" alt=""></a><div><h3>${en}</h3><p>${copy}</p><a class="mini" href="kyoku.html#song${n}">「${name}」の部屋へ</a></div>`}
+ axes.forEach(([l],i)=>{const b=document.createElement('button');b.type='button';b.textContent=l;b.onclick=()=>select(i);box.append(b)});select(0)
+}
+/* 選んだ色が、画面いっぱいにひろがる */
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches
+$$('.irokabe .iro').forEach(a=>a.addEventListener('click',ev=>{
+ if(still||ev.metaKey||ev.ctrlKey||ev.shiftKey||!a.animate)return
+ const h=document.getElementById(a.dataset.k);ev.preventDefault()
+ const r=a.getBoundingClientRect(),o=document.createElement('div');o.id='hako';o.style.cssText=`left:${r.left}px;top:${r.top}px;width:${r.width}px;height:${r.height}px;background:${getComputedStyle(h).backgroundColor}`
+ const g=$('img',a).cloneNode();o.append(g);document.body.append(o);$('.e',h).loading='eager'
+ g.animate([{opacity:1},{opacity:1,offset:.35},{opacity:0}],{duration:560,fill:'forwards'})
+ o.animate([{},{left:0,top:0,width:innerWidth+'px',height:innerHeight+'px'}],{duration:560,easing:'cubic-bezier(.7,0,.2,1)',fill:'forwards'}).finished.then(()=>{
+  history.pushState(null,'','#'+a.dataset.k);const d=document.documentElement;d.style.scrollBehavior='auto';scrollTo(0,h.getBoundingClientRect().top+scrollY);d.style.scrollBehavior=''
+  const t=$('h2',h);t.tabIndex=-1;t.focus({preventScroll:true});o.animate([{opacity:1},{opacity:0}],{duration:380}).finished.then(()=>o.remove())})
+}))
