@@ -42,6 +42,8 @@ if(box){
   fo.innerHTML=`<a href="kyoku.html#song${n}"><img src="media/s${n}-s.webp" width="480" height="600" alt=""></a><div><h3>${en}</h3><p>${copy}</p><a class="mini" href="kyoku.html#song${n}">「${name}」の部屋へ</a></div>`}
  axes.forEach(([l],i)=>{const b=document.createElement('button');b.type='button';b.textContent=l;b.onclick=()=>select(i);box.append(b)});select(0)
 }
+/* 楽団の動きを止める */
+const tm=$('.tomeru');if(tm)tm.onclick=()=>{const s=tm.getAttribute('aria-pressed')!=='true';tm.setAttribute('aria-pressed',s);tm.textContent=s?'演奏の動きを再開する':'演奏の動きを止める';$$('.butai source:not([media*=reduced]),.butai img').forEach(e=>{const k=e.tagName==='IMG'?'src':'srcset';e[k]=e[k].replace(/(-still)?\.webp/,s?'-still.webp':'.webp')})}
 /* 選んだ色が、画面いっぱいにひろがる */
 const still=matchMedia('(prefers-reduced-motion: reduce)').matches
 $$('.irokabe .iro').forEach(a=>a.addEventListener('click',ev=>{
