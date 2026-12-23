@@ -27,6 +27,23 @@ tg.onclick=()=>open(!nav.classList.contains('open'))
 nav.onclick=e=>{if(e.target.closest('a'))open(false)}
 document.addEventListener('click',e=>{if(!e.target.closest('.atama'))open(false)})
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('open')){open(false);tg.focus()}})
+/* 絵を動かす：はじめは止まった絵。画面に入ったものだけ、動く絵（名-u.webp）に替える */
+const uk=/^media\/(s\d+|p\d|kaiju|takara|tobira|gakudan)(-sp|-s)?(-u)?\.webp/,yasumu=matchMedia('(prefers-reduced-motion: reduce)')
+let tomaru=false;try{tomaru=localStorage.getItem('e')==='tomaru'}catch(e){}
+const miru=new Set
+function kae(img,on){
+ on=on&&!tomaru&&!yasumu.matches&&!navigator.connection?.saveData
+ if(!!img.ugoku===on)return;img.ugoku=on
+ const f=(el,k)=>{const v=el.getAttribute(k);if(v)el.setAttribute(k,v.replace(/(-u)?\.webp/g,on?'-u.webp':'.webp'))},p=img.closest('picture')
+ if(p)$$('source',p).forEach(e=>f(e,'srcset'));f(img,'srcset');f(img,'src')
+}
+const eio=new IntersectionObserver(l=>l.forEach(({target:g,isIntersecting:v})=>{v?miru.add(g):miru.delete(g)
+ if(v&&!(g.complete&&g.naturalWidth))g.addEventListener('load',()=>kae(g,miru.has(g)),{once:true});else kae(g,v)}),{rootMargin:'40px'})
+const kaeru=()=>{miru.forEach(g=>kae(g,true));$$('.tomeru').forEach(b=>{b.setAttribute('aria-pressed',tomaru);b.textContent=tomaru?'絵の動きを再開する':'絵の動きを止める'})}
+$$('.tomeru').forEach(b=>b.onclick=()=>{tomaru=!tomaru;try{localStorage.setItem('e',tomaru?'tomaru':'ugoku')}catch(e){}kaeru()})
+yasumu.addEventListener('change',kaeru);kaeru()
+const mimamoru=()=>$$('img').forEach(g=>{if(uk.test(g.getAttribute('src')))eio.observe(g)})
+document.readyState==='complete'?mimamoru():addEventListener('load',mimamoru)
 /* 二つの軸 */
 const axes=[
 ['身体性 × 空間性','Ambient Blues','息の切れ目で環境音が前に出る。足で刻んでいた拍を、いつの間にか雨粒が引き継ぎます。',4,'雨のすきま'],
@@ -39,11 +56,9 @@ const box=$('.axes'),fo=$('.focus')
 if(box){
  const select=i=>{const[,en,copy,n,name]=axes[i];$$('button',box).forEach((b,j)=>b.setAttribute('aria-pressed',i===j))
   $$('.jiku li').forEach(l=>l.classList.toggle('iru',axes[i][0].includes($('b',l).textContent)))
-  fo.innerHTML=`<a href="kyoku.html#song${n}"><img src="media/s${n}-s.webp" width="480" height="600" alt=""></a><div><h3>${en}</h3><p>${copy}</p><a class="mini" href="kyoku.html#song${n}">「${name}」の部屋へ</a></div>`}
+  fo.innerHTML=`<a href="kyoku.html#song${n}"><img src="media/s${n}-s.webp" width="480" height="600" alt=""></a><div><h3>${en}</h3><p>${copy}</p><a class="mini" href="kyoku.html#song${n}">「${name}」の部屋へ</a></div>`;eio.observe($('img',fo))}
  axes.forEach(([l],i)=>{const b=document.createElement('button');b.type='button';b.textContent=l;b.onclick=()=>select(i);box.append(b)});select(0)
 }
-/* 楽団の動きを止める */
-const tm=$('.tomeru');if(tm)tm.onclick=()=>{const s=tm.getAttribute('aria-pressed')!=='true';tm.setAttribute('aria-pressed',s);tm.textContent=s?'演奏の動きを再開する':'演奏の動きを止める';$$('.butai source:not([media*=reduced]),.butai img').forEach(e=>{const k=e.tagName==='IMG'?'src':'srcset';e[k]=e[k].replace(/(-still)?\.webp/,s?'-still.webp':'.webp')})}
 /* 選んだ色が、画面いっぱいにひろがる */
 const still=matchMedia('(prefers-reduced-motion: reduce)').matches
 $$('.irokabe .iro').forEach(a=>a.addEventListener('click',ev=>{
