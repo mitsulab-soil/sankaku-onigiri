@@ -56,7 +56,7 @@ const box=$('.axes'),fo=$('.focus')
 if(box){
  const select=i=>{const[,en,copy,n,name]=axes[i];$$('button',box).forEach((b,j)=>b.setAttribute('aria-pressed',i===j))
   $$('.jiku li').forEach(l=>l.classList.toggle('iru',axes[i][0].includes($('b',l).textContent)))
-  fo.innerHTML=`<a href="kyoku.html#song${n}"><img src="media/s${n}-s.webp" width="480" height="600" alt=""></a><div><h3>${en}</h3><p>${copy}</p><a class="mini" href="kyoku.html#song${n}">「${name}」の部屋へ</a></div>`;eio.observe($('img',fo))}
+  fo.innerHTML=`<a href="kyoku.html#song${n}"><img src="media/s${n}-s.webp" width="480" height="600" alt=""></a><div><h3>${en}</h3><p>${copy}</p><a class="mini" href="kyoku.html#song${n}">「${name}」の部屋へ</a><br><a class="mini" href="oto.html#k=${i}">この組み合わせを、音の水辺で鳴らす</a></div>`;eio.observe($('img',fo))}
  axes.forEach(([l],i)=>{const b=document.createElement('button');b.type='button';b.textContent=l;b.onclick=()=>select(i);box.append(b)});select(0)
 }
 /* 選んだ色が、画面いっぱいにひろがる */
