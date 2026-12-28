@@ -1,4 +1,4 @@
-/* 杜工舎「杜のなかまたち」の動きを、このサイト用に写したもの。小人を歩かせる・転ばせる・のぞかせる（2026-12-23）
+/* mitsulab のなかまたちの動きを、このサイト用に写したもの。小人を歩かせる・転ばせる・のぞかせる（2026-12-23）
    置き場 <div class="niwa" data-nk="tsugi gen" data-mono="zairyo:18 cedar:80"></div>
    のぞき <span class="nozoki" data-k="yuzu" data-from="left"></span>  絵は media/nk/<名>.webp（240pxのコマを12列3段） */
 (()=>{'use strict';

@@ -1,4 +1,4 @@
-/* さんかくおにぎり（2026-12-23）。装いは、杜工舎「杜のなかまたち」に合わせた */
+/* さんかくおにぎり（2026-12-23）。装いは、mitsulab のなかまたちに合わせた */
 :root{--sumi:#17201b;--mori:#16211c;--kami:#e9ede7;--sen:#17201b33;--akari:#ffb56b;--atama:84px;--min:"Zen Old Mincho","Hiragino Mincho ProN","Yu Mincho",serif;--kaku:"Zen Kaku Gothic New","Hiragino Kaku Gothic ProN",sans-serif;--maru:"Zen Maru Gothic","Hiragino Maru Gothic ProN","Hiragino Kaku Gothic ProN",sans-serif}
 *,*::before,*::after{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:var(--atama);background:var(--mori);-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--mori);color:var(--sumi);font:400 16px/2 var(--kaku);-webkit-font-smoothing:antialiased;overflow-x:clip}
