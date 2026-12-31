@@ -71,3 +71,5 @@ $$('.irokabe .iro').forEach(a=>a.addEventListener('click',ev=>{
   history.pushState(null,'','#'+a.dataset.k);const d=document.documentElement;d.style.scrollBehavior='auto';scrollTo(0,h.getBoundingClientRect().top+scrollY);d.style.scrollBehavior=''
   const t=$('h2',h);t.tabIndex=-1;t.focus({preventScroll:true});o.animate([{opacity:1},{opacity:0}],{duration:380}).finished.then(()=>o.remove())})
 }))
+/* MVと試聴が重ならないように、片方を止める */
+$$('.mv video').forEach(v=>{v.onplay=()=>{audio.pause();$$('.mv video').forEach(w=>w!==v&&w.pause())};audio.addEventListener('play',()=>v.pause())})
